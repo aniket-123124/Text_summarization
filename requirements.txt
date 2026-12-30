@@ -1,0 +1,10 @@
+streamlit
+python-docx
+pymupdf
+easyocr
+nltk
+scikit-learn
+pandas
+torch
+transformers
+openpyxl
